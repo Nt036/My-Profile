@@ -8,11 +8,8 @@ body {
 }
 
 #pic{width:150px; height:150px; border-radius:50%; border:10px solid hotpink;margin-left:110px;
-
-    
-    
-    
 }
+
 #h1{text-align:center ;
 color:forestgreen; padding-top:20px;
 
@@ -35,7 +32,7 @@ color:forestgreen; padding-top:20px;
 
 }
 
-#1{box-shadow:2px 3px 4px forestgreen;margin-bottom:5px;
+#1st{box-shadow:2px 3px 4px forestgreen;margin-bottom:5px;
     
     
 }
